@@ -20,6 +20,7 @@ local_settings.py
 # Virtualenv alternative names
 venv/
 env/
+.env
 
 # Windows system files
 Thumbs.db
